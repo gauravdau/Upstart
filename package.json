@@ -1,0 +1,8 @@
+{
+  "name": "task01-http-server",
+  "version": "1.0.0",
+  "description": "HTTP server with JSON routes and a 404 handler",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "license": "MIT"
+}
